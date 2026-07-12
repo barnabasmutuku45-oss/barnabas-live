@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barnabas Webcam Studio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+<header>
+
+    <h2><i class="fa-solid fa-video"></i> Barnabas Webcam Studio</h2>
+
+    <div class="status">
+        <span class="live">● LIVE</span>
+        <button>⚙ Settings</button>
+    </div>
+
+</header>
+
+<div class="workspace">
+
+    <!-- Left Sidebar -->
+    <h3>Scenes</h3>
+
+<button class="scene-btn" id="sceneCamera">
+📷 Camera
+</button>
+
+<button class="scene-btn" id="sceneLogo">
+🏷 Camera + Logo
+</button>
+
+<button class="scene-btn" id="sceneLower">
+📝 Camera + Lower Third
+</button>
+
+<button class="scene-btn" id="sceneBoth">
+🎥 Broadcast
+</button>
+
+    <!-- Preview -->
+    <main>
+
+        <video id="video" autoplay playsinline></video>
+        <img id="logo" src="" alt="Logo">
+        <div id="lowerThird">
+
+    <h2 id="displayName">Barnabas</h2>
+
+    <p id="displayTitle">
+        Software Engineer
+    </p>
+
+</div>
+
+    </main>
+
+    <!-- Right Sidebar -->
+    <aside class="right-panel">
+
+        <h3>Controls</h3>
+        <select id="cameraSelect">
+    <option value="">Select Camera</option>
+</select>
+
+        <button id="startCamera">
+            <i class="fa-solid fa-camera"></i>
+            Start Camera
+        </button>
+
+        <button id="capture">
+            <i class="fa-solid fa-image"></i>
+            Capture
+        </button>
+
+        <button id="record">
+            <i class="fa-solid fa-circle"></i>
+            Record
+        </button>
+
+        <button id="stopRecord">
+            <i class="fa-solid fa-stop"></i>
+            Stop
+        </button>
+
+        <button id="fullscreen">
+            <i class="fa-solid fa-expand"></i>
+            Full Screen
+        </button>
+        <hr>
+
+<h3>Audio Mixer</h3>
+
+<label>Microphone Volume</label>
+
+<input
+    type="range"
+    id="micVolume"
+    min="0"
+    max="100"
+    value="100">
+
+<button id="muteMic">
+    🔊 Mute Microphone
+</button>
+<hr>
+
+<h3>Logo Overlay</h3>
+
+<input type="file" id="logoUpload" accept="image/*">
+
+<button id="toggleLogo">
+    Show Logo
+</button>
+<hr>
+
+<h3>Lower Third</h3>
+
+<input
+type="text"
+id="personName"
+placeholder="Name">
+
+<input
+type="text"
+id="personTitle"
+placeholder="Title">
+
+<button id="showLowerThird">
+Show Lower Third
+</button>
+
+    </aside>
+
+</div>
+
+<footer>
+
+    <div>
+        Status : Ready
+    </div>
+
+    <div id="timer">
+    ⏹ Ready
+</div>
+
+</footer>
+
+<canvas id="canvas"></canvas>
+
+<script src="script.js"></script>
+
+</body>
+</html>
